@@ -11,7 +11,7 @@ Enthusiastic and tech-driven professional with a solid foundation in cybersecuri
 - CI/CD Tools: Railway, Render, Vercel
 
 # 👔 Professional Experiences
-Website & IT Specialist	                                  Sept 2025 –  Present
+Website & IT Specialist	                                  Sept 2025 –  Oct 2026
 Invent Alliance Limited — Lagos, Nigeria (Hybrid)
 - Supported daily IT operations, website maintenance, and system administration.
 - Assisted with server-side operations, application deployment, and hosting environment management.
