@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Wisdom Offiong
-Enthusiastic and tech-driven professional with a solid foundation in cybersecurity, web development, and ethical hacking. Skilled in building secure systems, monitoring threats, and developing innovative digital solutions. Strong understanding of SOC monitoring, endpoint protection, and network security. Recognized for excellent leadership, critical thinking, project management, and teamwork skills, with a continuous zeal to learn, adapt, and contribute to organizational success.
+Enthusiastic and results-driven Full-Stack Developer with practical experience in building dynamic, responsive, and user-friendly web applications using the MERN stack (MongoDB, Express.js, React.js, and Node.js). Skilled in developing front-end interfaces, building server-side applications, designing and managing databases, and integrating RESTful APIs. Possesses strong problem-solving, analytical, and debugging skills, with the ability to collaborate effectively, learn new technologies, and develop scalable and efficient software solutions.
 
 
 #  💻 Tools Proficiency
